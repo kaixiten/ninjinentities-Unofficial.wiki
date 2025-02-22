@@ -1,1 +1,1 @@
-Welcome to the ninjinentities-Unofficial wiki!
+First, download Blockbench and create a model.
